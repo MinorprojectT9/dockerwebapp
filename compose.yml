@@ -13,7 +13,7 @@ services:
   application:
     image: sujitharaoo/auto:app
     ports:
-      - "1111:8080"
+      - "1432:8080"
     deploy:
       replicas: 3
     depends_on:
